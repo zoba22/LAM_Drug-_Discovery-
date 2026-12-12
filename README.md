@@ -21,7 +21,16 @@ To use Bioinformatics + Drug Discovery to find a better drug / drug combination 
 - Secondary Targets: FKBP12, VEGF-D, Autophagy pathway
 
 **3. Drug Discovery - Molecular Docking**
-- Tool: AutoDock Vina / PyMOL## Results
+- Tool: AutoDock Vina / PyMOL## Results### Pathway Enrichment (Enrichr)
+
+Top enriched pathways from Top 20 DEGs:
+
+* **Extracellular Matrix Organization** (Reactome) - ECM remodeling, LOX, MFAP5
+* **Epithelial to Mesenchymal Transition - EMT** (Reactome / MSigDB Hallmark) - CDH1 / CDH2 switch
+* **TGF-beta Signaling** (MSigDB Hallmark / WikiPathways) - SERPINE1 activation
+* **Hippo Signaling Pathway** (KEGG) - cell proliferation
+
+Interpretation: TGF-beta drives EMT and ECM remodeling in LAM, with LOX and SERPINE1 as central mediators.
 
 ### Protein-Protein Interaction Network
 
