@@ -21,7 +21,23 @@ To use Bioinformatics + Drug Discovery to find a better drug / drug combination 
 - Secondary Targets: FKBP12, VEGF-D, Autophagy pathway
 
 **3. Drug Discovery - Molecular Docking**
-- Tool: AutoDock Vina / PyMOL## Results### Pathway Enrichment (Enrichr)
+- Tool: AutoDock Vina / PyMOL## Results### Pathway Enrichment (Enrichr)### Drug Prediction (DGIdb)
+
+Drug-gene interactions for hub genes:
+
+**LOX:**
+* PRIMAQUINE - Approved
+* CCT365623 - Inhibitor
+* COMPOUND 21B - Inhibitor
+
+**SERPINE1:**
+* ARGIPRESSIN - Approved
+* EPIRUBICIN HYDROCHLORIDE - Approved
+* CETRORELIX - Approved
+* ORLISTAT - Approved
+* LINITANIB - Not Approved
+
+Interpretation: LOX and SERPINE1 are druggable targets. PRIMAQUINE and ORLISTAT are FDA-approved drugs that could be repurposed for LAM treatment.
 
 Top enriched pathways from Top 20 DEGs:
 
