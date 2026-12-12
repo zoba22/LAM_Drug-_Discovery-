@@ -1,4 +1,5 @@
-# LAM Drug Discovery - Bioinformatics Project## LAM Bioinformatics Analysis - Final Project
+# LAM Drug Discovery - Bioinformatics Project##
+LAM Bioinformatics Analysis - Final Project
 
 This project identifies key genes, pathways, and potential drugs for Lymphangioleiomyomatosis (LAM) using public RNA-seq data (GSE120490).
 
