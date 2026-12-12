@@ -21,7 +21,21 @@ To use Bioinformatics + Drug Discovery to find a better drug / drug combination 
 - Secondary Targets: FKBP12, VEGF-D, Autophagy pathway
 
 **3. Drug Discovery - Molecular Docking**
-- Tool: AutoDock Vina / PyMOL
+- Tool: AutoDock Vina / PyMOL## Results
+
+### Protein-Protein Interaction Network
+
+![STRING Network](string_network.png)
+
+**Hub Genes identified from GSE12027 (14 LAM vs 11 Controls):**
+
+* LOX - central hub, connected to ECM remodeling
+* CDH1 / CDH2 - cell adhesion, EMT
+* SERPINE1 - TGF-beta / fibrosis pathway
+* MFAP5 - extracellular matrix
+* MYH11 - smooth muscle contraction
+
+Top 20 DEGs: CDH2, CXCL6, ANXA10, MFAP5, RPS4Y1, DCBLD2, PAPPA, TFPI2, SERPINE1, LOX, MYH11, RGS1, SEPP1, TMOD1, ID1, SFTPB, CDH1, HTR2B, OGN, IGLC1
 - Drugs tested: Sirolimus (reference), Everolimus, Hydroxychloroquine, Simvastatin
 - Goal: Find a drug with higher binding affinity than Sirolimus, or a combination that blocks 2 pathways at once.
 
