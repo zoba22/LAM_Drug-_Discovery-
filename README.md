@@ -1,4 +1,13 @@
-# LAM Drug Discovery - Bioinformatics Project
+# LAM Drug Discovery - Bioinformatics Project## LAM Bioinformatics Analysis - Final Project
+
+This project identifies key genes, pathways, and potential drugs for Lymphangioleiomyomatosis (LAM) using public RNA-seq data (GSE120490).
+
+**Key Findings:**
+* Top Hub Genes: LOX, SERPINE1, CDH1, CDH2, MFAP5
+* Key Pathway: TGF-beta drives EMT and ECM remodeling
+* Potential Drugs: PRIMAQUINE (targets LOX) and ORLISTAT (targets SERPINE1)
+
+Dataset: GSE120490 | Tools: GEO2R, Enrichr, STRING, DGIdb
 
 ## The Problem
 Lymphangioleiomyomatosis (LAM) is a rare, progressive lung disease that affects almost exclusively women.
